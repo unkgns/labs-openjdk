@@ -105,7 +105,8 @@ void CodeInstaller::pd_relocate_JavaMethod(CodeBuffer &cbuf, methodHandle& metho
 }
 
 bool CodeInstaller::pd_relocate(address pc, jint mark) {
-  Unimplemented();
+  // Poll relocation is not implemented yet. Returning false lets the caller
+  // handle entry, frame, and other non-relocation marks.
   return false;
 }
 
